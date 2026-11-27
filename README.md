@@ -1,49 +1,25 @@
-# Stock Trading AI — Pattern-Based Trader
+# Stock Trading Practice
 
-## 📈 Overview
+## Overview
 
-This project implements an intelligent algorithm to predict and trade stocks in a simulated environment. Starting with a fixed capital of `$100`, the program processes stock price histories and decides when to **BUY**, **SELL**, or **HOLD** shares of various stocks.
+Notebook exercise implementing rule-based buy and sell decisions from recent stock-price trends.
 
-Your objective: **maximize profit by the end of the simulation**.
+## Notebook location
 
----
+The notebook JSON is stored in the unusually named file `stock prediction games`. After downloading or cloning, make a local copy with an `.ipynb` extension and open it in Jupyter or another compatible notebook editor. The original file is preserved.
 
-## 🧠 Strategy
+The implementation defines a transaction function using recent price changes. Supply the expected cash, share holdings, and price arrays when exploring it; it is an educational simulation.
 
-This program uses a **rule-based trading strategy** that considers recent price trends of each stock:
+## Reproducibility
 
-- **Trend Analysis**: Uses the difference between the 5th and 1st day price to identify upward or downward momentum.
-- **Buying Logic**: If a stock is rising steadily, the algorithm attempts to buy as many shares as possible (limited by available cash).
-- **Selling Logic**: If a stock is falling and we own it, we sell all holdings.
-- **Delayed Funds**: Money from sold stocks only becomes available the next day — this constraint is respected.
+This cleanup does not rerun the notebook or validate its saved outputs. Record dependency versions and input data when extending the exercise.
 
-Optional (Advanced versions):
-- Linear Regression-based trend fitting.
-- Volatility filtering.
-- Persistent history tracking using file I/O.
-- Final day liquidation strategy.
+## Committed files
 
----
+- `LICENSE`
+- `compiletest--1.json`
+- `stock prediction games`
 
-## 🧾 Input Format
+## License
 
-Each day, the algorithm receives:
-
-- First line:
-- `m`: money available for buying **(float)**
-- `k`: number of stocks available **(int)**
-- `d`: remaining trading days **(int)**
-
-- Followed by `k` lines (one per stock):
-
----
-
-
----
-
-## ▶️ How to Run
-
-This code is designed to be run in an interactive judge that supplies one day's input at a time. To run it locally for debugging:
-
-```bash
-python3 main.py < input.txt > output.txt
+MIT. See [LICENSE](LICENSE).
